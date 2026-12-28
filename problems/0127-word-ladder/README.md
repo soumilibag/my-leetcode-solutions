@@ -133,5 +133,5 @@ public:
 ## Remarks
 
 <!-- remarks:start -->
-_No remarks yet._
+slightly diff from lc qs genetic mutation, since list is longer but word length is short, check on the word itself instead of checking with every other word in the list
 <!-- remarks:end -->
