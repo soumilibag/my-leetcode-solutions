@@ -1,12 +1,5 @@
 class Solution {
 public:
-    bool isclose(string a, string b){
-        int cnt=0;
-        for (int i=0;i<8;i++){
-            if (a[i]!=b[i]) cnt++;
-        }
-        return (cnt==1);
-    }
     int ladderLength(string beginWord, string endWord, vector<string>& wordList) {
         unordered_set<string> dict(wordList.begin(),wordList.end());
         if (!dict.count(endWord)) return 0;
