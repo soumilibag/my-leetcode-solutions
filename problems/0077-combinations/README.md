@@ -98,5 +98,5 @@ private:
 ## Remarks
 
 <!-- remarks:start -->
-_No remarks yet._
+backtracking on an implied list of number 1 to n, each backtracking starts from the next number (first time its 1)
 <!-- remarks:end -->
