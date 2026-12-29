@@ -192,5 +192,5 @@ public:
 ## Remarks
 
 <!-- remarks:start -->
-_No remarks yet._
+solved using dp bitmask, we keep a  bitmask of need for each node ie whcih nodes must be filled before placing this node, pos is determined by popcount +1 bcuz set bits total count is the no. of nodes filled till now
 <!-- remarks:end -->
