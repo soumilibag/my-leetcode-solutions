@@ -1,11 +1,12 @@
 # My LeetCode Solutions
 
 <!-- leetcode-index:start -->
-**Solved: 3**
+**Solved: 4**
 
 | # | Problem | Difficulty | Topics | Solutions | Last solved |
 | --: | --- | --- | --- | --- | --- |
 | 46 | [Permutations](problems/0046-permutations/README.md) | Medium | Array, Backtracking | [C++](problems/0046-permutations/solution.cpp) | 2026-12-29 |
 | 77 | [Combinations](problems/0077-combinations/README.md) | Medium | Backtracking | [C++](problems/0077-combinations/solution.cpp) | 2026-12-29 |
 | 127 | [Word Ladder](problems/0127-word-ladder/README.md) | Hard | Hash Table, String, Breadth-First Search, Bidirectional Search | [C++](problems/0127-word-ladder/solution.cpp) | 2026-12-28 |
+| 3530 | [Maximum Profit from Valid Topological Order in DAG](problems/3530-maximum-profit-from-valid-topological-order-in-dag/README.md) | Hard | Array, Dynamic Programming, Bit Manipulation, Graph Theory, Topological Sort, Bitmask | [C++](problems/3530-maximum-profit-from-valid-topological-order-in-dag/solution.cpp) | 2026-12-29 |
 <!-- leetcode-index:end -->
