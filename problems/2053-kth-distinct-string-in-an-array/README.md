@@ -114,5 +114,5 @@ public:
 ## Remarks
 
 <!-- remarks:start -->
-_No remarks yet._
+simple approach by brute force
 <!-- remarks:end -->
