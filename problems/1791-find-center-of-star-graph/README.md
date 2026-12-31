@@ -75,5 +75,5 @@ public:
 ## Remarks
 
 <!-- remarks:start -->
-_No remarks yet._
+we know for any next edges the common vertex btw the first n second edge will automatically be the centre
 <!-- remarks:end -->
