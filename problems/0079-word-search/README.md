@@ -133,5 +133,5 @@ public:
 ## Remarks
 
 <!-- remarks:start -->
-_No remarks yet._
+simple backtracking, could use dp as well but constraints are very small so backtracking works
 <!-- remarks:end -->
