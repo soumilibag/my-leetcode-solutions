@@ -1,12 +1,13 @@
 # My LeetCode Solutions
 
 <!-- leetcode-index:start -->
-**Solved: 6**
+**Solved: 7**
 
 | # | Problem | Difficulty | Topics | Solutions | Last solved |
 | --: | --- | --- | --- | --- | --- |
 | 46 | [Permutations](problems/0046-permutations/README.md) | Medium | Array, Backtracking | [C++](problems/0046-permutations/solution.cpp) | 2026-12-29 |
 | 77 | [Combinations](problems/0077-combinations/README.md) | Medium | Backtracking | [C++](problems/0077-combinations/solution.cpp) | 2026-12-29 |
+| 79 | [Word Search](problems/0079-word-search/README.md) | Medium | Array, String, Backtracking, Depth-First Search, Matrix | [C++](problems/0079-word-search/solution.cpp) | 2026-12-31 |
 | 127 | [Word Ladder](problems/0127-word-ladder/README.md) | Hard | Hash Table, String, Breadth-First Search, Bidirectional Search | [C++](problems/0127-word-ladder/solution.cpp) | 2026-12-28 |
 | 1791 | [Find Center of Star Graph](problems/1791-find-center-of-star-graph/README.md) | Easy | Graph Theory | [C++](problems/1791-find-center-of-star-graph/solution.cpp) | 2026-12-31 |
 | 2053 | [Kth Distinct String in an Array](problems/2053-kth-distinct-string-in-an-array/README.md) | Easy | Array, Hash Table, String, Counting | [C++](problems/2053-kth-distinct-string-in-an-array/solution.cpp) | 2026-12-30 |
