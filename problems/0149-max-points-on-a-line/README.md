@@ -108,5 +108,5 @@ private:
 ## Remarks
 
 <!-- remarks:start -->
-_No remarks yet._
+brute forcing to calculate slope every time for each specific point n keeping seperate maps for each point
 <!-- remarks:end -->
