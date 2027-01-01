@@ -87,5 +87,5 @@ public:
 ## Remarks
 
 <!-- remarks:start -->
-_No remarks yet._
+plain binary search
 <!-- remarks:end -->
